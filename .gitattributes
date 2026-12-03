@@ -1,0 +1,6 @@
+* text=auto
+# Shell and SQL run inside the Linux container: keep LF endings even on Windows checkouts.
+*.sh   text eol=lf
+*.sql  text eol=lf
+*.csv  text eol=lf
+Makefile text eol=lf

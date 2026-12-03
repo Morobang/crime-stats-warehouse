@@ -1,0 +1,9 @@
+# Source data: download from https://doi.org/10.25828/5MAW-4H90 (see README).
+# Not committed until DataFirst's licence terms are confirmed to allow redistribution.
+data/raw/*
+!data/raw/.gitkeep
+
+.env
+__pycache__/
+*.pyc
+.venv/

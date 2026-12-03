@@ -1,0 +1,25 @@
+services:
+  db:
+    build: ./docker/db
+    image: crime-stats-db:local
+    container_name: crime-stats-db
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-crime_stats}
+      POSTGRES_USER: ${POSTGRES_USER:-crime}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-crime}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db:/db:ro
+      - ./data/raw:/data/raw:ro
+      - ./reference:/reference:ro
+      - ./tests:/tests:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:
