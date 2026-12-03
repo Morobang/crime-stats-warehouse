@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Morobang/crime-stats-warehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/Morobang/crime-stats-warehouse/actions/workflows/ci.yml)
 ![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-336791?logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-3.4-5CAE58)
+![PostGIS](https://img.shields.io/badge/PostGIS-3.5-5CAE58)
 ![Tests: pgTAP](https://img.shields.io/badge/tests-pgTAP-blue)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-yellow.svg)](LICENSE)
 

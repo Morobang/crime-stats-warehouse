@@ -1,5 +1,5 @@
 # PostGIS 16 plus pgTAP (unit tests in SQL) and pg_prove (the test runner).
-FROM postgis/postgis:16-3.4
+FROM postgis/postgis:16-3.5
 
 RUN apt-get update \
  && apt-get install -y --no-install-recommends \
